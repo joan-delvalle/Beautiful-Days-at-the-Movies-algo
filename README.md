@@ -1,1 +1,1 @@
-# Beautiful-Days-at-the-Movies-algo
+# Beautiful-Days-at-the-Movies-algo The program iterates through each day from i to j and reverses its digits to calculate the difference.If the difference is divisible by k, it counts the day as beautiful and returns the total number of beautiful days.
